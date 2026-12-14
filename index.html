@@ -232,13 +232,13 @@ footer{border-top:1px solid var(--line);margin-top:24px;padding:16px 0 30px;colo
       var box = document.createElement('div'); box.className = 'hunk';
       if(h.rem.length){
         var r1 = document.createElement('span'); r1.className = 'row1';
-        var l1 = document.createElement('span'); l1.className = 'lbl'; l1.textContent = 'كان';
+        var l1 = document.createElement('span'); l1.className = 'lbl'; l1.textContent = '−';
         r1.appendChild(l1); r1.appendChild(document.createTextNode(h.rem.join(' ')));
         box.appendChild(r1);
       }
       if(h.add.length){
         var r2 = document.createElement('span'); r2.className = 'row2';
-        var l2 = document.createElement('span'); l2.className = 'lbl'; l2.textContent = 'بقى';
+        var l2 = document.createElement('span'); l2.className = 'lbl'; l2.textContent = '+';
         r2.appendChild(l2); r2.appendChild(document.createTextNode(h.add.join(' ')));
         box.appendChild(r2);
       }
